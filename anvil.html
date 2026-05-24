@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anvil Dodger</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #222;
+            color: white;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        canvas {
+            background-color: #87CEEB; /* Sky blue background */
+            border: 4px solid #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        #instructions {
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Dodge the Anvils!</h2>
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+    <div id="instructions">
+        <p>Use <b>Left</b> and <b>Right</b> arrow keys to move.</p>
+        <p>Press <b>Space</b> to restart if you get squashed.</p>
+    </div>
+
+    <!-- This links your HTML to the JavaScript file -->
+    <script src="anvil.js"></script>
+    <p>Use <b>A</b> and <b>D</b> keys to move.</p>
+</body>
+</html>
